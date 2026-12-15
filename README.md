@@ -1,8 +1,6 @@
 # Detection Resources 
 List of resources for detection engineering concepts. 
 
-<img width="750" height="200" alt="Inspire Personal Best GIF by inspirehealthservices" src="https://github.com/user-attachments/assets/6b63f4c4-6184-49ad-a971-1088f58efa68" />
-
 ### Reading List 
 | Status | Resource | Source | Topic | Date Added | Comments |
 |---|---|---|---|---|---|
